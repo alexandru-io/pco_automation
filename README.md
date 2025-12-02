@@ -34,3 +34,7 @@ You can learn more about Planning Center's API [here](https://developer.planning
 ## Copyright & License
 
 Copyright Ministry Centered Technologies. Licensed MIT.
+
+## Usage
+
+pcs.py scheduled-people
